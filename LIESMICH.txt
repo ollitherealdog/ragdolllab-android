@@ -1,0 +1,7 @@
+Ragdoll Lab - Android-Projekt (WebView-Huelle um das Spiel)
+Idee: Olli, Code gemeinsam mit Claude (Anthropic)
+
+Weg A (Handy-tauglich, ohne PC): Ordner auf GitHub hochladen -> Reiter "Actions" -> "APK bauen" -> Run workflow
+   -> nach ~3 Min unter "Artifacts" RagdollLab-apk herunterladen, entpacken, app-debug.apk installieren.
+Weg B (PC): Ordner in Android Studio oeffnen -> Build > Build APK(s).
+Spiel aktualisieren: neue ragdoll-lab.html nach app/src/main/assets/index.html kopieren und neu bauen.
